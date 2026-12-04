@@ -1,0 +1,170 @@
+{
+ "id": "w274",
+ "repo": "eigataigai",
+ "repository": "https://github.com/boku-kai/eigataigai",
+ "title": "詠歌大概",
+ "writer": "藤原定家 (近衛稙家の写本)",
+ "script": "仮名・漢字",
+ "era": "鎌倉 (写本は室町)",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_(Eiga_taigai),_compiled_by_Fujiwara_no_Teika_(1162%E2%80%931241)_MET_DP-13238-004.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_%28Eiga_taigai%29%2C_compiled_by_Fujiwara_no_Teika_%281162%E2%80%931241%29_MET_DP-13238-004.jpg",
+   "width": 4000,
+   "height": 3002,
+   "license": "CC0",
+   "artist": "Creator:Konoe Taneie",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Book; Calligraphy",
+   "date": "1531date QS:P571,+1531-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_(Eiga_taigai),_compiled_by_Fujiwara_no_Teika_(1162%E2%80%931241)_MET_DP-13238-008.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_%28Eiga_taigai%29%2C_compiled_by_Fujiwara_no_Teika_%281162%E2%80%931241%29_MET_DP-13238-008.jpg",
+   "width": 4000,
+   "height": 3002,
+   "license": "CC0",
+   "artist": "Creator:Konoe Taneie",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Book; Calligraphy",
+   "date": "1531date QS:P571,+1531-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_(Eiga_taigai),_compiled_by_Fujiwara_no_Teika_(1162%E2%80%931241)_MET_DP-13238-001.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_%28Eiga_taigai%29%2C_compiled_by_Fujiwara_no_Teika_%281162%E2%80%931241%29_MET_DP-13238-001.jpg",
+   "width": 4000,
+   "height": 3002,
+   "license": "CC0",
+   "artist": "Creator:Konoe Taneie",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Book; Calligraphy",
+   "date": "1531date QS:P571,+1531-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_(Eiga_taigai),_compiled_by_Fujiwara_no_Teika_(1162%E2%80%931241)_MET_DP-13238-003.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_%28Eiga_taigai%29%2C_compiled_by_Fujiwara_no_Teika_%281162%E2%80%931241%29_MET_DP-13238-003.jpg",
+   "width": 4000,
+   "height": 3002,
+   "license": "CC0",
+   "artist": "Creator:Konoe Taneie",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Book; Calligraphy",
+   "date": "1531date QS:P571,+1531-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_(Eiga_taigai),_compiled_by_Fujiwara_no_Teika_(1162%E2%80%931241)_MET_DP-13238-002.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_%28Eiga_taigai%29%2C_compiled_by_Fujiwara_no_Teika_%281162%E2%80%931241%29_MET_DP-13238-002.jpg",
+   "width": 4000,
+   "height": 3002,
+   "license": "CC0",
+   "artist": "Creator:Konoe Taneie",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Book; Calligraphy",
+   "date": "1531date QS:P571,+1531-00-00T00:00:00Z/9"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w274",
+   "title": "詠歌大概 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%A0%E6%AD%8C%E5%A4%A7%E6%A6%82-Manuscript_Version_of_%E2%80%9CFundamentals_of_Poetic_Composition%E2%80%9D_(Eiga_taigai)%2C_compiled_by_Fujiwara_no_Teika_(1162%E2%80%931241)_MET_DP-13238-004.jpg",
+   "credit": "Wikimedia Commons 「詠歌大概-Manuscript Version of “Fundamentals of Poetic Composition” (Eiga taigai), compiled by Fujiwara no Teika (1162–1241) MET DP-13238-004.jpg」 Creator:Konoe Taneie / CC0、「詠歌大概-Manuscript Version of “Fundamentals of Poetic Composition” (Eiga taigai), compiled by Fujiwara no Teika (1162–1241) MET DP-13238-008.jpg」 Creator:Konoe Taneie / CC0、「詠歌大概-Manuscript Version of “Fundamentals of Poetic Composition” (Eiga taigai), compiled by Fujiwara no Teika (1162–1241) MET DP-13238-003.jpg」 Creator:Konoe Taneie / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w274/images/001.jpg",
+     "thumb": "books/cm-w274/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 3002,
+     "rect": [
+      2055,
+      185,
+      1690,
+      2475
+     ]
+    },
+    {
+     "file": "books/cm-w274/images/001.jpg",
+     "thumb": "books/cm-w274/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4000,
+     "height": 3002,
+     "rect": [
+      325,
+      185,
+      1695,
+      2475
+     ]
+    },
+    {
+     "file": "books/cm-w274/images/002.jpg",
+     "thumb": "books/cm-w274/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 4000,
+     "height": 3002,
+     "rect": [
+      2105,
+      185,
+      1640,
+      2475
+     ]
+    },
+    {
+     "file": "books/cm-w274/images/002.jpg",
+     "thumb": "books/cm-w274/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 4000,
+     "height": 3002,
+     "rect": [
+      325,
+      185,
+      1680,
+      2475
+     ]
+    },
+    {
+     "file": "books/cm-w274/images/003.jpg",
+     "thumb": "books/cm-w274/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 4000,
+     "height": 3002,
+     "rect": [
+      2060,
+      185,
+      1685,
+      2475
+     ]
+    },
+    {
+     "file": "books/cm-w274/images/003.jpg",
+     "thumb": "books/cm-w274/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 4000,
+     "height": 3002,
+     "rect": [
+      325,
+      185,
+      1700,
+      2475
+     ]
+    }
+   ]
+  }
+ ]
+}
